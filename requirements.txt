@@ -1,0 +1,12 @@
+# x402 Bazaar Skill - Python Dependencies
+# Only 3 dependencies required for full functionality
+# Browse-only mode requires NONE of these
+
+# HTTP client for API requests
+httpx>=0.27.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Ethereum wallet and signing (only needed for paid calls)
+eth-account>=0.11.0
